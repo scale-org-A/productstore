@@ -1,0 +1,6 @@
+com\example\productstore\config\CloudinaryConfig.class
+com\example\productstore\entity\Product.class
+com\example\productstore\ProductstoreApplication.class
+com\example\productstore\repository\ProductRepository.class
+com\example\productstore\service\ProductService.class
+com\example\productstore\controller\ProductController.class
